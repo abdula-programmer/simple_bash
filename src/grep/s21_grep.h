@@ -12,10 +12,12 @@ struct FLAGS {
   int count_lines;
   int files_with_matches;
   int line_number;
+  int without_name;
   int e_flag;
   int pattern;
   int report_error;
   int file_patterns;
+  int num_files;
 
   char patterns[100][256];
   int num_patterns;
